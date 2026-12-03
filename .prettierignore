@@ -1,0 +1,6 @@
+.next
+node_modules
+public/draco
+playwright-report
+test-results
+package-lock.json

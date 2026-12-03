@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" role="img" aria-label="WIDDEI">
+  <title>WIDDEI (temporary wordmark)</title>
+  <rect width="360" height="64" fill="#080B10"/>
+  <path d="M20 14h14M20 14v36M20 50h14" stroke="#00B8E6" stroke-width="4" fill="none"/>
+  <text x="52" y="44" fill="#F4F6F8" font-family="Space Grotesk, Arial, sans-serif" font-size="30" letter-spacing="10">WIDDEI</text>
+</svg>

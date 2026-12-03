@@ -1,0 +1,107 @@
+/*
+ * WIDDEI design tokens — single source of truth for CSS.
+ * Tailwind v4 turns every --color-*, --font-*, --spacing-* … variable into utilities
+ * (e.g. bg-obsidian, text-titanium, font-display). WebGL colours are mirrored in
+ * src/config/theme.ts — keep both in sync when changing the palette.
+ */
+@theme {
+  /* Core palette */
+  --color-obsidian: #080b10;
+  --color-obsidian-2: #0c1117;
+  --color-graphite: #18212b;
+  --color-graphite-2: #111821;
+  --color-steel: #263240;
+  --color-line: #1f2a36;
+  --color-titanium: #bcc5ce;
+  --color-muted: #8592a0;
+  --color-cyan: #00b8e6;
+  --color-cyan-soft: #5fd3f0;
+  --color-cyan-deep: #00739a;
+  --color-offwhite: #f4f6f8;
+
+  /* Signal colours — used only for detections, statuses and alerts */
+  --color-signal-green: #3ddc97;
+  --color-signal-amber: #f2b33d;
+  --color-signal-red: #ff5a5f;
+
+  /* Typography (font variables are injected by next/font in the root layout) */
+  --font-display: var(--font-space-grotesk), "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+
+  --text-display-xl: clamp(2.75rem, 6.2vw, 6.75rem);
+  --text-display-xl--line-height: 0.95;
+  --text-display-xl--letter-spacing: -0.04em;
+  --text-display-lg: clamp(2.375rem, 4.8vw, 5rem);
+  --text-display-lg--line-height: 0.98;
+  --text-display-lg--letter-spacing: -0.035em;
+  --text-display-md: clamp(2rem, 3.8vw, 3.75rem);
+  --text-display-md--line-height: 1.04;
+  --text-display-md--letter-spacing: -0.03em;
+  --text-lead: clamp(1.0625rem, 1.3vw, 1.3125rem);
+  --text-lead--line-height: 1.6;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1.2;
+  --text-micro--letter-spacing: 0.14em;
+
+  /* Spacing scale additions */
+  --spacing-section: clamp(6rem, 14vh, 11rem);
+  --spacing-gutter: clamp(1.25rem, 4vw, 3.5rem);
+
+  /* Layout */
+  --container-site: 88rem;
+
+  /* Radii — engineering aesthetic: mostly square, tiny chamfer feel */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion */
+  --ease-industrial: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --ease-snap: cubic-bezier(0.7, 0, 0.2, 1);
+
+  --animate-scan: scan 3.2s var(--ease-snap) infinite;
+  --animate-blink: blink 1.6s steps(2, start) infinite;
+  --animate-rise: rise 1.1s var(--ease-industrial) both;
+  --animate-fade-up: fade-up 0.9s var(--ease-industrial) both;
+
+  @keyframes rise {
+    from {
+      transform: translateY(110%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes scan {
+    0% {
+      transform: translateY(-10%);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(1000%);
+      opacity: 0;
+    }
+  }
+  @keyframes blink {
+    to {
+      visibility: hidden;
+    }
+  }
+}

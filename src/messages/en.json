@@ -1,0 +1,712 @@
+{
+  "meta": {
+    "siteName": "WIDDEI",
+    "defaultTitle": "WIDDEI — Intelligence Beyond Human Reach",
+    "defaultDescription": "WIDDEI develops AI, robotics and computer-vision systems for industrial inspection and occupational safety: autonomous inspection drones and the ISG360 safety platform.",
+    "home": {
+      "title": "WIDDEI — Intelligence Beyond Human Reach",
+      "description": "Industrial AI, robotics and autonomous inspection. WIDDEI is building inspection drones and the ISG360 computer-vision safety platform as one integrated ecosystem."
+    },
+    "drone": {
+      "title": "WIDDEI Drone Systems — Autonomous Industrial Inspection",
+      "description": "Inspection drones being developed for indoor factories and hard-to-reach industrial areas, with sensor integration, autonomous missions and image-based risk detection."
+    },
+    "isg360": {
+      "title": "ISG360 — AI-Powered Industrial Safety Inspection",
+      "description": "ISG360 is a computer-vision safety platform in development: PPE detection, restricted-area monitoring, visible leak detection, CCTV integration and central management."
+    },
+    "technology": {
+      "title": "Technology — Computer Vision, Edge AI and Autonomy",
+      "description": "The technology stack behind WIDDEI: computer vision, edge inference, autonomous navigation, sensor integration and a central industrial data platform."
+    },
+    "industries": {
+      "title": "Industries — Target Sectors for Industrial Inspection",
+      "description": "Sectors WIDDEI is designing for: manufacturing, chemical facilities, energy, textile, warehousing, metal and steel, and water treatment."
+    },
+    "rnd": {
+      "title": "Research & Development — WIDDEI",
+      "description": "WIDDEI's research areas, development approach and pilot partner programme for industrial AI and robotic inspection."
+    },
+    "about": {
+      "title": "About WIDDEI — Industrial Technology Startup",
+      "description": "WIDDEI is an industrial technology startup combining AI, robotics and computer vision to make hazardous industrial areas visible and safer."
+    },
+    "contact": {
+      "title": "Contact WIDDEI — Request a Demo or Pilot Partnership",
+      "description": "Get in touch with WIDDEI for technology demonstrations, pilot partnerships and collaboration on industrial inspection and safety."
+    }
+  },
+  "nav": {
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "products": "Products",
+    "droneSystems": "Drone Systems",
+    "droneSystemsDesc": "Autonomous inspection drones for industrial environments",
+    "isg360": "ISG360",
+    "isg360Desc": "Computer-vision safety inspection platform",
+    "technology": "Technology",
+    "industries": "Industries",
+    "rnd": "R&D",
+    "rndLong": "Research & Development",
+    "about": "About",
+    "contact": "Contact",
+    "requestDemo": "Request a Demo",
+    "platformLogin": "Platform Login",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "switchTo": "Türkçe",
+    "mainNavigation": "Main navigation"
+  },
+  "footer": {
+    "tagline": "AI, robotics and computer vision for industrial inspection and occupational safety.",
+    "products": "Products",
+    "company": "Company",
+    "explore": "Explore",
+    "status": "Both products are currently in development. Interactive demonstrations on this website use representative data.",
+    "rights": "All rights reserved.",
+    "conceptNote": "3D drone visuals are concept renders and do not depict final hardware."
+  },
+  "common": {
+    "inDevelopment": "In development",
+    "planned": "Planned",
+    "research": "Research",
+    "concept": "Concept",
+    "representativeData": "Representative data",
+    "conceptModel": "Concept model — not final hardware",
+    "interactiveDemo": "Interactive Technology Demonstration",
+    "learnMore": "Learn more",
+    "explore": "Explore",
+    "scroll": "Scroll",
+    "webglFallback": "Interactive 3D view is unavailable on this device. Showing a static concept illustration.",
+    "loading3d": "Loading 3D scene"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Industrial AI · Robotics · Computer Vision",
+      "title": "Intelligence Beyond Human Reach.",
+      "subtitle": "WIDDEI builds autonomous inspection drones and AI-powered safety intelligence for the places in industry that people should not — or cannot — reach.",
+      "ctaPrimary": "Explore Our Technology",
+      "ctaSecondary": "Request a Demo",
+      "specs": [
+        { "label": "Focus", "value": "Industrial inspection" },
+        { "label": "Products", "value": "Drone Systems · ISG360" },
+        { "label": "Stage", "value": "In development" }
+      ]
+    },
+    "challenge": {
+      "index": "01",
+      "label": "The Industrial Challenge",
+      "title": "The riskiest areas of a facility are often the least visible.",
+      "intro": "Industrial plants depend on inspection, yet much of it is still manual, periodic and exposed to danger. Risks grow in exactly the places that are hardest to see.",
+      "items": [
+        {
+          "title": "Hazardous work zones",
+          "text": "Confined spaces, heights, chemical areas and live machinery put inspectors directly in harm's way."
+        },
+        {
+          "title": "Manual inspection limits",
+          "text": "Clipboard rounds are slow, hard to repeat consistently and leave long gaps between checks."
+        },
+        {
+          "title": "Safety violations",
+          "text": "Missing PPE and restricted-area entries happen in seconds — and are rarely captured at scale."
+        },
+        {
+          "title": "Invisible operational risks",
+          "text": "Leaks, obstructions and anomalies in hard-to-reach areas can go unnoticed until they escalate."
+        },
+        {
+          "title": "Time and cost of inspection",
+          "text": "Scaffolding, shutdowns and specialist crews make every inspection cycle expensive."
+        }
+      ]
+    },
+    "inspection": {
+      "index": "02",
+      "label": "Autonomous Inspection",
+      "title": "A drone that goes where inspectors shouldn't.",
+      "intro": "WIDDEI Drone Systems are being designed to fly inspection routes inside factories and industrial sites, capturing imagery from areas that are dangerous, costly or impossible to reach on foot.",
+      "steps": [
+        {
+          "tag": "Waypoint A",
+          "title": "Mission start",
+          "text": "A planned inspection route is loaded from the central platform."
+        },
+        {
+          "tag": "Waypoint B",
+          "title": "Field-of-view scanning",
+          "text": "The camera payload scans structures, equipment and floor areas along the route."
+        },
+        {
+          "tag": "Waypoint C",
+          "title": "Inspection zones",
+          "text": "Defined zones are captured systematically so results can be compared over time."
+        },
+        {
+          "tag": "Waypoint D",
+          "title": "Data to platform",
+          "text": "Imagery is passed to image-processing models for risk and anomaly review."
+        }
+      ],
+      "telemetry": {
+        "title": "Simulated mission telemetry",
+        "altitude": "Altitude",
+        "speed": "Speed",
+        "zone": "Zone",
+        "coverage": "Coverage"
+      }
+    },
+    "vision": {
+      "index": "03",
+      "label": "Computer Vision Intelligence",
+      "title": "ISG360 turns cameras into safety sensors.",
+      "intro": "ISG360 is being developed to analyse camera streams for occupational safety risks. Select a detection module below to explore how it is designed to work."
+    },
+    "platform": {
+      "index": "04",
+      "label": "ISG360 Platform",
+      "title": "One control surface for site-wide safety.",
+      "intro": "Violations, camera health, event history and audit records — designed to come together in a single management panel for safety teams."
+    },
+    "engineering": {
+      "index": "05",
+      "label": "Engineering & Hardware",
+      "title": "Engineered component by component.",
+      "intro": "Scroll to separate the concept airframe into its core subsystems. The final hardware design is in development; this model is a replaceable concept."
+    },
+    "ecosystem": {
+      "index": "06",
+      "label": "WIDDEI Ecosystem",
+      "title": "One ecosystem. Complete visibility.",
+      "intro": "Drones, fixed cameras, sensors, edge AI and the ISG360 platform are designed as a single connected system. Select a node to see its role."
+    },
+    "industries": {
+      "index": "07",
+      "label": "Industries",
+      "title": "Designed for demanding industrial environments.",
+      "intro": "Target sectors where inspection is difficult and safety stakes are high.",
+      "note": "These are target sectors for our technology, not customer references."
+    },
+    "cta": {
+      "title": "Let's engineer a safer industrial future.",
+      "text": "We are looking for industrial facilities, partners and investors who want to shape the next generation of inspection and safety technology with us.",
+      "demo": "Request a Demo",
+      "pilot": "Become a Pilot Partner",
+      "contact": "Contact WIDDEI"
+    }
+  },
+  "demo": {
+    "badge": "Interactive Technology Demonstration",
+    "disclaimer": "Illustrative scene. Detections, confidence scores and events are pre-defined for demonstration — this is not a live AI model.",
+    "modulesLabel": "Detection modules",
+    "all": "All modules",
+    "modules": {
+      "person": "Person detection",
+      "helmet": "Helmet detection",
+      "vest": "Safety vest detection",
+      "restricted": "Restricted area",
+      "leak": "Liquid leakage"
+    },
+    "moduleDescriptions": {
+      "all": "All detection modules active on the same camera view.",
+      "person": "Locates people in the frame as the basis for every safety rule.",
+      "helmet": "Checks whether each detected person is wearing a hard hat.",
+      "vest": "Checks for high-visibility safety vests on detected people.",
+      "restricted": "Flags people entering polygon-defined restricted zones.",
+      "leak": "Highlights visible liquid spills or leaks on the floor."
+    },
+    "labels": {
+      "person": "person",
+      "helmet": "helmet",
+      "noHelmet": "no_helmet",
+      "vest": "vest",
+      "noVest": "no_vest",
+      "zone": "restricted_zone",
+      "violation": "zone_violation",
+      "leak": "liquid_leak"
+    },
+    "events": "Event log",
+    "noEvents": "No events for this module.",
+    "camera": "CAM-04 · Production Hall B",
+    "simulated": "SIMULATED",
+    "eventTypes": {
+      "noHelmet": "Hard hat not detected",
+      "noVest": "Safety vest not detected",
+      "zone": "Restricted area entry",
+      "leak": "Possible liquid leakage",
+      "person": "Persons in view"
+    },
+    "severity": {
+      "high": "High",
+      "medium": "Medium",
+      "info": "Info"
+    }
+  },
+  "platform": {
+    "badge": "Product preview",
+    "disclaimer": "Representative data. This preview illustrates the planned ISG360 interface and does not show a live system.",
+    "tabs": {
+      "overview": "Overview",
+      "cameras": "Cameras",
+      "events": "Events",
+      "audit": "Audit log"
+    },
+    "kpi": {
+      "openViolations": "Open violations",
+      "camerasOnline": "Cameras online",
+      "eventsToday": "Events today",
+      "avgResponse": "Avg. response"
+    },
+    "liveViolations": "Violation notifications",
+    "eventsByType": "Events by type · 7 days",
+    "cameraGrid": "Camera grid",
+    "status": {
+      "online": "Online",
+      "degraded": "Degraded",
+      "offline": "Offline"
+    },
+    "eventHistory": "Event history",
+    "columns": {
+      "time": "Time",
+      "camera": "Camera",
+      "type": "Type",
+      "status": "Status"
+    },
+    "eventStatus": {
+      "open": "Open",
+      "acknowledged": "Acknowledged",
+      "resolved": "Resolved"
+    },
+    "auditTitle": "Audit records",
+    "audit": [
+      "Inspection report generated — Production Hall B",
+      "Restricted zone polygon updated — Chemical Store",
+      "Alert acknowledged by safety officer",
+      "Drone mission imagery imported for analysis",
+      "Camera CAM-11 marked for maintenance"
+    ],
+    "types": {
+      "helmet": "Hard hat",
+      "vest": "Vest",
+      "zone": "Zone",
+      "leak": "Leak"
+    },
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+  },
+  "ecosystem": {
+    "flowLabel": "Data flow",
+    "nodes": {
+      "environment": {
+        "title": "Industrial Environment",
+        "text": "Production halls, tank farms, warehouses and confined spaces — the physical areas to be inspected."
+      },
+      "capture": {
+        "title": "Drone & Cameras",
+        "text": "Inspection drones and fixed IP/CCTV cameras capture imagery and sensor data across the site."
+      },
+      "edge": {
+        "title": "Edge AI",
+        "text": "Computer-vision models are designed to run close to the source to reduce latency and bandwidth."
+      },
+      "platform": {
+        "title": "WIDDEI Platform",
+        "text": "ISG360 collects detections, events and inspection records into one central data layer."
+      },
+      "alerts": {
+        "title": "Alerts & Analytics",
+        "text": "Notifications, reports and trends help teams prioritise and track safety performance."
+      },
+      "operators": {
+        "title": "Industrial Operators",
+        "text": "Safety officers and plant managers act on insights and plan the next inspection missions."
+      }
+    },
+    "feedback": "Mission planning & configuration"
+  },
+  "industries": {
+    "useCasesLabel": "Potential applications",
+    "items": {
+      "manufacturing": {
+        "name": "Manufacturing",
+        "text": "Production halls with moving machinery, forklifts and shift-based PPE compliance.",
+        "uses": ["PPE compliance", "Machine-zone safety", "Overhead inspection"]
+      },
+      "chemical": {
+        "name": "Chemical Facilities",
+        "text": "Process areas where leaks and restricted-zone entries carry serious consequences.",
+        "uses": ["Visible leak detection", "Restricted areas", "Tank and pipe inspection"]
+      },
+      "energy": {
+        "name": "Energy",
+        "text": "Plants and substations with assets at height and in high-risk zones.",
+        "uses": ["Asset inspection", "Hazard-zone monitoring", "Remote visual checks"]
+      },
+      "textile": {
+        "name": "Textile",
+        "text": "Large production floors with dense machinery and continuous operation.",
+        "uses": ["PPE compliance", "Aisle and zone safety", "Process monitoring"]
+      },
+      "warehousing": {
+        "name": "Warehousing",
+        "text": "High-bay racking, vehicle traffic and wide areas that are slow to inspect manually.",
+        "uses": ["Rack inspection", "Pedestrian-vehicle zones", "Indoor drone surveys"]
+      },
+      "metal": {
+        "name": "Metal & Steel",
+        "text": "Heat, heavy loads and overhead cranes create zones people should avoid.",
+        "uses": ["Crane-zone safety", "PPE compliance", "Structure inspection"]
+      },
+      "water": {
+        "name": "Water Treatment",
+        "text": "Basins, pump stations and confined spaces that are hard to reach.",
+        "uses": ["Confined-space inspection", "Leak monitoring", "Perimeter zones"]
+      }
+    }
+  },
+  "parts": {
+    "frame": {
+      "name": "Frame",
+      "text": "Rigid airframe with ducted propeller guards for close-proximity indoor flight."
+    },
+    "camera": {
+      "name": "Camera",
+      "text": "Stabilised gimbal payload for inspection-grade imagery."
+    },
+    "sensors": {
+      "name": "Sensors",
+      "text": "Spatial sensing for positioning and obstacle awareness in GPS-denied spaces."
+    },
+    "processing": {
+      "name": "Processing unit",
+      "text": "On-board compute for flight control and edge image processing."
+    },
+    "propulsion": {
+      "name": "Propulsion system",
+      "text": "Brushless motors and propellers sized for stable, controlled indoor flight."
+    },
+    "communication": {
+      "name": "Communication system",
+      "text": "Data and control links back to the ground station and central platform."
+    }
+  },
+  "pages": {
+    "drone": {
+      "eyebrow": "Product · In development",
+      "title": "WIDDEI Drone Systems",
+      "subtitle": "Industrial inspection drones designed for enclosed factories, hard-to-reach structures and areas where human access is dangerous or costly.",
+      "capabilitiesTitle": "Designed capabilities",
+      "capabilities": [
+        {
+          "title": "Indoor factory inspection",
+          "text": "Flight in enclosed environments where satellite positioning is unavailable.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Hard-to-reach areas",
+          "text": "Visual access to heights, ceilings, tanks, ducts and confined spaces.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Autonomous inspection missions",
+          "text": "Repeatable routes and zones planned from the central platform.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Sensor & camera integration",
+          "text": "Modular payloads for visual and additional sensing needs.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Image-based risk detection",
+          "text": "Captured imagery analysed for risks and anomalies with computer vision.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Platform integration",
+          "text": "Mission data flows into ISG360 alongside fixed-camera detections.",
+          "status": "inDevelopment"
+        }
+      ],
+      "roadmapTitle": "Development path",
+      "roadmap": [
+        {
+          "phase": "Phase 1",
+          "title": "Inspection workflows",
+          "text": "Defining inspection missions, data capture and platform integration with existing drone platforms.",
+          "status": "inDevelopment"
+        },
+        {
+          "phase": "Phase 2",
+          "title": "Autonomy & sensing",
+          "text": "Indoor positioning, obstacle awareness and autonomous route execution.",
+          "status": "research"
+        },
+        {
+          "phase": "Phase 3",
+          "title": "WIDDEI hardware",
+          "text": "Long-term goal: designing and manufacturing our own inspection drone hardware.",
+          "status": "planned"
+        }
+      ],
+      "engineeringTitle": "Concept architecture",
+      "engineeringText": "Scroll to explore the main subsystems of the concept airframe."
+    },
+    "isg360": {
+      "eyebrow": "Product · In development",
+      "title": "ISG360",
+      "subtitle": "An AI and computer-vision based industrial safety inspection platform that turns existing cameras into continuous safety monitoring.",
+      "featuresTitle": "Platform capabilities in development",
+      "features": [
+        {
+          "title": "PPE detection",
+          "text": "Hard hats, safety vests and other personal protective equipment."
+        },
+        {
+          "title": "Restricted areas",
+          "text": "Polygon-defined zones with entry violation detection."
+        },
+        {
+          "title": "Visible leak detection",
+          "text": "Visible liquid spills and leaks on monitored surfaces."
+        },
+        {
+          "title": "IP camera & CCTV",
+          "text": "Designed to integrate with existing camera infrastructure."
+        },
+        {
+          "title": "Real-time analysis",
+          "text": "Continuous analysis of video streams as events happen."
+        },
+        {
+          "title": "Event & violation records",
+          "text": "Every detection logged with time, camera and evidence frame."
+        },
+        {
+          "title": "Central management panel",
+          "text": "Cameras, rules, zones and users managed in one place."
+        },
+        {
+          "title": "Notifications & reporting",
+          "text": "Alerts to responsible teams and periodic safety reports."
+        },
+        {
+          "title": "Drone imagery analysis",
+          "text": "Footage from WIDDEI drone missions analysed in the same platform."
+        }
+      ],
+      "demoTitle": "See the detection modules",
+      "platformTitle": "Management panel preview"
+    },
+    "technology": {
+      "eyebrow": "Technology",
+      "title": "Engineering the Future of Industrial Intelligence.",
+      "subtitle": "Computer vision, edge AI, autonomy and a central data platform — developed as one integrated technology stack.",
+      "pillarsTitle": "Technology pillars",
+      "pillars": [
+        {
+          "title": "Computer vision",
+          "text": "Detection and segmentation models for people, PPE, zones and visible anomalies in industrial scenes."
+        },
+        {
+          "title": "Edge AI",
+          "text": "Inference designed to run near cameras and on-board, reducing latency and keeping raw video local."
+        },
+        {
+          "title": "Autonomous navigation",
+          "text": "Research into indoor positioning, obstacle awareness and repeatable inspection routes."
+        },
+        {
+          "title": "Sensor integration",
+          "text": "Combining camera data with additional sensors for richer situational awareness."
+        },
+        {
+          "title": "Central platform",
+          "text": "A single data layer for events, missions, cameras, users and reports."
+        },
+        {
+          "title": "Integration-first",
+          "text": "Built to connect with existing CCTV infrastructure and industrial workflows."
+        }
+      ],
+      "ecosystemTitle": "System architecture",
+      "principlesTitle": "Engineering principles",
+      "principles": [
+        {
+          "title": "Honest capability",
+          "text": "We label what is in development, what is planned and what is research."
+        },
+        {
+          "title": "Privacy-aware by design",
+          "text": "Safety analytics focused on rules and events, not on identifying individuals."
+        },
+        {
+          "title": "Human in the loop",
+          "text": "AI surfaces risks; trained people make the decisions."
+        },
+        {
+          "title": "Modular hardware",
+          "text": "Replaceable components and payloads instead of closed systems."
+        }
+      ]
+    },
+    "industries": {
+      "eyebrow": "Industries",
+      "title": "Built for the places inspection is hardest.",
+      "subtitle": "WIDDEI focuses on sectors with hazardous areas, large facilities and strict safety requirements.",
+      "note": "The sectors below are target markets for our technology. They are not customer references."
+    },
+    "rnd": {
+      "eyebrow": "Research & Development",
+      "title": "See Beyond Human Limits.",
+      "subtitle": "Our R&D connects robotics, computer vision and industrial safety engineering — with a clear distinction between research, development and deployment.",
+      "areasTitle": "Research areas",
+      "areas": [
+        {
+          "title": "Industrial computer vision",
+          "text": "Robust detection under difficult lighting, occlusion, dust and camera angles typical of plants."
+        },
+        {
+          "title": "Indoor drone autonomy",
+          "text": "Navigation and positioning where GPS is unavailable and obstacles are dense."
+        },
+        {
+          "title": "Edge deployment",
+          "text": "Efficient models that run on constrained on-site and on-board hardware."
+        },
+        {
+          "title": "Anomaly detection",
+          "text": "Identifying visible deviations such as leaks or obstructions from inspection imagery."
+        },
+        {
+          "title": "Drone hardware design",
+          "text": "Airframe, propulsion and payload concepts for indoor industrial inspection."
+        },
+        {
+          "title": "Human-centred safety UX",
+          "text": "Interfaces that help safety teams act quickly without alert fatigue."
+        }
+      ],
+      "processTitle": "How we develop",
+      "process": [
+        {
+          "step": "01",
+          "title": "Field understanding",
+          "text": "Learning inspection and safety workflows directly from industrial environments."
+        },
+        {
+          "step": "02",
+          "title": "Prototype",
+          "text": "Building and testing software and hardware prototypes in controlled settings."
+        },
+        {
+          "step": "03",
+          "title": "Pilot",
+          "text": "Validating with pilot partners on real operational conditions."
+        },
+        {
+          "step": "04",
+          "title": "Scale",
+          "text": "Hardening, certification work and productisation."
+        }
+      ],
+      "pilotTitle": "Pilot partner programme",
+      "pilotText": "We are looking for industrial facilities interested in co-developing and validating WIDDEI technology in real operating conditions.",
+      "pilotCta": "Become a Pilot Partner"
+    },
+    "about": {
+      "eyebrow": "About WIDDEI",
+      "title": "Making hazardous industrial areas visible — and safer.",
+      "subtitle": "WIDDEI is a technology startup developing AI, robotics, autonomous systems and computer vision for industrial inspection and occupational safety.",
+      "missionTitle": "Mission",
+      "mission": "To inspect the areas of industrial facilities that are difficult, dangerous or costly for people to reach — using robotics and AI — and to give organisations a central infrastructure to detect and manage safety risks.",
+      "visionTitle": "Vision",
+      "vision": "An industry where no one has to put themselves at risk to know what is happening on site.",
+      "approachTitle": "Our approach",
+      "approach": [
+        {
+          "title": "One ecosystem",
+          "text": "WIDDEI Drone Systems and ISG360 are parts of one integrated industrial technology ecosystem, not separate ventures."
+        },
+        {
+          "title": "Civil and industrial",
+          "text": "Our focus is civilian industrial inspection and occupational safety."
+        },
+        {
+          "title": "Built with industry",
+          "text": "We develop with feedback from the people who run and protect industrial sites."
+        },
+        {
+          "title": "Transparent progress",
+          "text": "We communicate our development stage honestly to partners and investors."
+        }
+      ],
+      "joinTitle": "Work with us",
+      "joinText": "Facilities, technology partners, accelerators and investors — we would like to hear from you."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's talk about your facility.",
+      "subtitle": "Request a technology demonstration, apply as a pilot partner or start a conversation with the WIDDEI team.",
+      "emailLabel": "E-mail",
+      "topicsTitle": "We can help with",
+      "topics": [
+        "Technology demonstrations",
+        "Pilot partnerships",
+        "Investment & accelerator programmes",
+        "Technical collaboration"
+      ]
+    }
+  },
+  "form": {
+    "name": "Name",
+    "company": "Company",
+    "email": "Corporate email",
+    "industry": "Industry",
+    "product": "Interested product",
+    "message": "Message",
+    "select": "Select…",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "industries": {
+      "manufacturing": "Manufacturing",
+      "chemical": "Chemical facilities",
+      "energy": "Energy",
+      "textile": "Textile",
+      "warehousing": "Warehousing",
+      "metal": "Metal and steel",
+      "water": "Water treatment",
+      "other": "Other"
+    },
+    "products": {
+      "drone": "WIDDEI Drone Systems",
+      "isg360": "ISG360",
+      "ecosystem": "Full ecosystem",
+      "pilot": "Pilot partnership",
+      "other": "Other / general enquiry"
+    },
+    "notConfiguredNotice": "Online form delivery is not configured yet. Your input will be validated, but messages cannot be delivered from this form at the moment.",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "companyRequired": "Please enter your company.",
+      "emailInvalid": "Please enter a valid email address.",
+      "emailCorporate": "Please use your corporate email address.",
+      "industryRequired": "Please select an industry.",
+      "productRequired": "Please select a product.",
+      "messageShort": "Please write at least 20 characters.",
+      "messageLong": "Please keep your message under 4000 characters.",
+      "generic": "Please check the highlighted fields."
+    },
+    "result": {
+      "success": "Thank you. Your message has been delivered to the WIDDEI team.",
+      "notConfigured": "Your message is valid but was NOT sent: online delivery is not configured yet. Please try again later.",
+      "failed": "Your message could not be delivered due to a technical problem. Please try again later."
+    },
+    "privacy": "We use the information you submit only to respond to your enquiry."
+  },
+  "notFound": {
+    "title": "Signal lost.",
+    "text": "The page you are looking for does not exist or has moved.",
+    "back": "Back to home"
+  }
+}

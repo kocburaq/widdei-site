@@ -1,0 +1,709 @@
+{
+  "meta": {
+    "siteName": "WIDDEI",
+    "defaultTitle": "WIDDEI — Intelligence Beyond Human Reach",
+    "defaultDescription": "WIDDEI, endüstriyel denetim ve iş güvenliği için yapay zekâ, robotik ve bilgisayarlı görü sistemleri geliştirir: otonom denetim drone'ları ve ISG360 güvenlik platformu.",
+    "home": {
+      "title": "WIDDEI — Intelligence Beyond Human Reach",
+      "description": "Endüstriyel yapay zekâ, robotik ve otonom denetim. WIDDEI, denetim drone'larını ve ISG360 bilgisayarlı görü güvenlik platformunu bütünleşik bir ekosistem olarak geliştiriyor."
+    },
+    "drone": {
+      "title": "WIDDEI Drone Systems — Otonom Endüstriyel Denetim",
+      "description": "Kapalı fabrikalar ve erişimi zor endüstriyel alanlar için geliştirilen denetim drone'ları: sensör entegrasyonu, otonom görevler ve görüntü tabanlı risk tespiti."
+    },
+    "isg360": {
+      "title": "ISG360 — Yapay Zekâ Destekli Endüstriyel İş Güvenliği Denetimi",
+      "description": "ISG360, geliştirilmekte olan bilgisayarlı görü tabanlı bir iş güvenliği platformudur: KKD tespiti, yasaklı alan takibi, görünür sızıntı tespiti, CCTV entegrasyonu ve merkezi yönetim."
+    },
+    "technology": {
+      "title": "Teknoloji — Bilgisayarlı Görü, Edge AI ve Otonomi",
+      "description": "WIDDEI'nin teknoloji altyapısı: bilgisayarlı görü, uçta çıkarım, otonom navigasyon, sensör entegrasyonu ve merkezi endüstriyel veri platformu."
+    },
+    "industries": {
+      "title": "Sektörler — Endüstriyel Denetim İçin Hedef Sektörler",
+      "description": "WIDDEI'nin hedeflediği sektörler: imalat, kimya tesisleri, enerji, tekstil, depolama, metal ve çelik, su arıtma tesisleri."
+    },
+    "rnd": {
+      "title": "Araştırma & Geliştirme — WIDDEI",
+      "description": "WIDDEI'nin endüstriyel yapay zekâ ve robotik denetim alanındaki araştırma konuları, geliştirme yaklaşımı ve pilot iş ortaklığı programı."
+    },
+    "about": {
+      "title": "WIDDEI Hakkında — Endüstriyel Teknoloji Girişimi",
+      "description": "WIDDEI; yapay zekâ, robotik ve bilgisayarlı görüyü bir araya getirerek tehlikeli endüstriyel alanları görünür ve daha güvenli hâle getiren bir teknoloji girişimidir."
+    },
+    "contact": {
+      "title": "WIDDEI İletişim — Demo veya Pilot İş Ortaklığı Talebi",
+      "description": "Teknoloji tanıtımları, pilot iş ortaklıkları ve endüstriyel denetim ile iş güvenliği alanında iş birliği için WIDDEI ile iletişime geçin."
+    }
+  },
+  "nav": {
+    "skipToContent": "İçeriğe geç",
+    "home": "Ana Sayfa",
+    "products": "Ürünler",
+    "droneSystems": "Drone Systems",
+    "droneSystemsDesc": "Endüstriyel ortamlar için otonom denetim drone'ları",
+    "isg360": "ISG360",
+    "isg360Desc": "Bilgisayarlı görü tabanlı iş güvenliği denetim platformu",
+    "technology": "Teknoloji",
+    "industries": "Sektörler",
+    "rnd": "Ar-Ge",
+    "rndLong": "Araştırma & Geliştirme",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "requestDemo": "Demo Talep Et",
+    "platformLogin": "Platform Girişi",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "language": "Dil",
+    "switchTo": "English",
+    "mainNavigation": "Ana gezinme"
+  },
+  "footer": {
+    "tagline": "Endüstriyel denetim ve iş güvenliği için yapay zekâ, robotik ve bilgisayarlı görü.",
+    "products": "Ürünler",
+    "company": "Şirket",
+    "explore": "Keşfet",
+    "status": "Her iki ürün de geliştirme aşamasındadır. Bu sitedeki etkileşimli gösterimler temsili veriler kullanır.",
+    "rights": "Tüm hakları saklıdır.",
+    "conceptNote": "3D drone görselleri konsept niteliğindedir ve nihai donanımı temsil etmez."
+  },
+  "common": {
+    "inDevelopment": "Geliştiriliyor",
+    "planned": "Planlanıyor",
+    "research": "Araştırma",
+    "concept": "Konsept",
+    "representativeData": "Temsili veri",
+    "conceptModel": "Konsept model — nihai donanım değildir",
+    "interactiveDemo": "Etkileşimli Teknoloji Gösterimi",
+    "learnMore": "Daha fazla bilgi",
+    "explore": "Keşfet",
+    "scroll": "Kaydır",
+    "webglFallback": "Bu cihazda etkileşimli 3D görünüm kullanılamıyor. Statik konsept çizimi gösteriliyor.",
+    "loading3d": "3D sahne yükleniyor"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Endüstriyel Yapay Zekâ · Robotik · Bilgisayarlı Görü",
+      "title": "Intelligence Beyond Human Reach.",
+      "subtitle": "WIDDEI, endüstride insanların ulaşmaması gereken ya da ulaşamadığı alanlar için otonom denetim drone'ları ve yapay zekâ destekli iş güvenliği zekâsı geliştirir.",
+      "ctaPrimary": "Teknolojimizi Keşfedin",
+      "ctaSecondary": "Demo Talep Et",
+      "specs": [
+        { "label": "Odak", "value": "Endüstriyel denetim" },
+        { "label": "Ürünler", "value": "Drone Systems · ISG360" },
+        { "label": "Aşama", "value": "Geliştiriliyor" }
+      ]
+    },
+    "challenge": {
+      "index": "01",
+      "label": "Endüstriyel Zorluk",
+      "title": "Bir tesisin en riskli alanları çoğu zaman en az görünen alanlarıdır.",
+      "intro": "Endüstriyel tesisler denetime dayanır; ancak denetimin büyük kısmı hâlâ manuel, dönemsel ve tehlikeye açıktır. Riskler tam da görülmesi en zor yerlerde büyür.",
+      "items": [
+        {
+          "title": "Tehlikeli çalışma alanları",
+          "text": "Kapalı alanlar, yükseklikler, kimyasal bölgeler ve çalışan makineler denetçileri doğrudan riske sokar."
+        },
+        {
+          "title": "Manuel denetimin sınırları",
+          "text": "Kâğıt-kalem turları yavaştır, tutarlı şekilde tekrarlanması zordur ve kontroller arasında uzun boşluklar bırakır."
+        },
+        {
+          "title": "İş güvenliği ihlalleri",
+          "text": "Eksik KKD ve yasaklı alan girişleri saniyeler içinde gerçekleşir ve nadiren ölçekli olarak kayda geçer."
+        },
+        {
+          "title": "Görünmeyen operasyonel riskler",
+          "text": "Erişimi zor alanlardaki sızıntılar, engeller ve anomaliler büyüyene kadar fark edilmeyebilir."
+        },
+        {
+          "title": "Denetim süresi ve maliyeti",
+          "text": "İskele kurulumu, duruşlar ve uzman ekipler her denetim döngüsünü maliyetli hâle getirir."
+        }
+      ]
+    },
+    "inspection": {
+      "index": "02",
+      "label": "Otonom Denetim",
+      "title": "Denetçilerin girmemesi gereken yerlere giden bir drone.",
+      "intro": "WIDDEI Drone Systems; fabrikalar ve endüstriyel tesisler içinde denetim rotaları uçarak yürüyerek ulaşılması tehlikeli, maliyetli veya imkânsız alanlardan görüntü toplamak üzere tasarlanıyor.",
+      "steps": [
+        {
+          "tag": "Rota noktası A",
+          "title": "Görev başlangıcı",
+          "text": "Planlanan denetim rotası merkezi platformdan yüklenir."
+        },
+        {
+          "tag": "Rota noktası B",
+          "title": "Görüş alanı taraması",
+          "text": "Kamera faydalı yükü rota boyunca yapıları, ekipmanları ve zemin alanlarını tarar."
+        },
+        {
+          "tag": "Rota noktası C",
+          "title": "Denetim bölgeleri",
+          "text": "Tanımlı bölgeler sistematik olarak görüntülenir; böylece sonuçlar zaman içinde karşılaştırılabilir."
+        },
+        {
+          "tag": "Rota noktası D",
+          "title": "Platforma veri aktarımı",
+          "text": "Görüntüler risk ve anomali değerlendirmesi için görüntü işleme modellerine aktarılır."
+        }
+      ],
+      "telemetry": {
+        "title": "Simüle görev telemetrisi",
+        "altitude": "İrtifa",
+        "speed": "Hız",
+        "zone": "Bölge",
+        "coverage": "Kapsama"
+      }
+    },
+    "vision": {
+      "index": "03",
+      "label": "Bilgisayarlı Görü Zekâsı",
+      "title": "ISG360 kameraları güvenlik sensörlerine dönüştürür.",
+      "intro": "ISG360, kamera görüntülerini iş güvenliği riskleri açısından analiz etmek üzere geliştiriliyor. Nasıl çalışacak şekilde tasarlandığını görmek için aşağıdan bir tespit modülü seçin."
+    },
+    "platform": {
+      "index": "04",
+      "label": "ISG360 Platformu",
+      "title": "Tesis genelinde güvenlik için tek kontrol yüzeyi.",
+      "intro": "İhlaller, kamera durumları, olay geçmişi ve denetim kayıtları — iş güvenliği ekipleri için tek bir yönetim panelinde bir araya gelecek şekilde tasarlanıyor."
+    },
+    "engineering": {
+      "index": "05",
+      "label": "Mühendislik ve Donanım",
+      "title": "Bileşen bileşen tasarlanan mühendislik.",
+      "intro": "Konsept gövdeyi temel alt sistemlerine ayırmak için kaydırın. Nihai donanım tasarımı geliştirme aşamasındadır; bu model değiştirilebilir bir konsepttir."
+    },
+    "ecosystem": {
+      "index": "06",
+      "label": "WIDDEI Ekosistemi",
+      "title": "Tek ekosistem. Tam görünürlük.",
+      "intro": "Drone'lar, sabit kameralar, sensörler, uç yapay zekâ ve ISG360 platformu tek bir bağlantılı sistem olarak tasarlanıyor. Rolünü görmek için bir düğüm seçin."
+    },
+    "industries": {
+      "index": "07",
+      "label": "Sektörler",
+      "title": "Zorlu endüstriyel ortamlar için tasarlandı.",
+      "intro": "Denetimin zor ve iş güvenliği risklerinin yüksek olduğu hedef sektörler.",
+      "note": "Bunlar teknolojimizin hedef sektörleridir; müşteri referansı değildir."
+    },
+    "cta": {
+      "title": "Let's engineer a safer industrial future.",
+      "text": "Yeni nesil denetim ve iş güvenliği teknolojisini bizimle birlikte şekillendirmek isteyen endüstriyel tesisleri, iş ortaklarını ve yatırımcıları arıyoruz.",
+      "demo": "Demo Talep Et",
+      "pilot": "Pilot İş Ortağı Olun",
+      "contact": "WIDDEI ile İletişime Geçin"
+    }
+  },
+  "demo": {
+    "badge": "Etkileşimli Teknoloji Gösterimi",
+    "disclaimer": "Temsili sahne. Tespitler, güven skorları ve olaylar gösterim amacıyla önceden tanımlanmıştır — bu canlı bir yapay zekâ modeli değildir.",
+    "modulesLabel": "Tespit modülleri",
+    "all": "Tüm modüller",
+    "modules": {
+      "person": "İnsan tespiti",
+      "helmet": "Baret tespiti",
+      "vest": "Yelek tespiti",
+      "restricted": "Yasaklı alan",
+      "leak": "Sıvı sızıntısı"
+    },
+    "moduleDescriptions": {
+      "all": "Tüm tespit modülleri aynı kamera görüntüsü üzerinde aktif.",
+      "person": "Her güvenlik kuralının temeli olarak görüntüdeki kişileri konumlandırır.",
+      "helmet": "Tespit edilen her kişinin baret takıp takmadığını kontrol eder.",
+      "vest": "Tespit edilen kişilerde yüksek görünürlüklü yelek olup olmadığını kontrol eder.",
+      "restricted": "Poligonla tanımlanmış yasaklı bölgelere giren kişileri işaretler.",
+      "leak": "Zemindeki görünür sıvı dökülmelerini veya sızıntılarını vurgular."
+    },
+    "labels": {
+      "person": "person",
+      "helmet": "helmet",
+      "noHelmet": "no_helmet",
+      "vest": "vest",
+      "noVest": "no_vest",
+      "zone": "restricted_zone",
+      "violation": "zone_violation",
+      "leak": "liquid_leak"
+    },
+    "events": "Olay kaydı",
+    "noEvents": "Bu modül için olay yok.",
+    "camera": "CAM-04 · Üretim Holü B",
+    "simulated": "SİMÜLASYON",
+    "eventTypes": {
+      "noHelmet": "Baret tespit edilmedi",
+      "noVest": "Yelek tespit edilmedi",
+      "zone": "Yasaklı alana giriş",
+      "leak": "Olası sıvı sızıntısı",
+      "person": "Görüntüdeki kişiler"
+    },
+    "severity": {
+      "high": "Yüksek",
+      "medium": "Orta",
+      "info": "Bilgi"
+    }
+  },
+  "platform": {
+    "badge": "Ürün önizlemesi",
+    "disclaimer": "Temsili veri. Bu önizleme planlanan ISG360 arayüzünü gösterir; canlı bir sistemi yansıtmaz.",
+    "tabs": {
+      "overview": "Genel bakış",
+      "cameras": "Kameralar",
+      "events": "Olaylar",
+      "audit": "Denetim kaydı"
+    },
+    "kpi": {
+      "openViolations": "Açık ihlaller",
+      "camerasOnline": "Çevrimiçi kameralar",
+      "eventsToday": "Bugünkü olaylar",
+      "avgResponse": "Ort. müdahale"
+    },
+    "liveViolations": "İhlal bildirimleri",
+    "eventsByType": "Türe göre olaylar · 7 gün",
+    "cameraGrid": "Kamera ızgarası",
+    "status": {
+      "online": "Çevrimiçi",
+      "degraded": "Kısıtlı",
+      "offline": "Çevrimdışı"
+    },
+    "eventHistory": "Olay geçmişi",
+    "columns": {
+      "time": "Saat",
+      "camera": "Kamera",
+      "type": "Tür",
+      "status": "Durum"
+    },
+    "eventStatus": {
+      "open": "Açık",
+      "acknowledged": "Onaylandı",
+      "resolved": "Çözüldü"
+    },
+    "auditTitle": "Denetim kayıtları",
+    "audit": [
+      "Denetim raporu oluşturuldu — Üretim Holü B",
+      "Yasaklı bölge poligonu güncellendi — Kimyasal Depo",
+      "Uyarı iş güvenliği uzmanı tarafından onaylandı",
+      "Drone görev görüntüleri analiz için içe aktarıldı",
+      "CAM-11 kamerası bakım için işaretlendi"
+    ],
+    "types": {
+      "helmet": "Baret",
+      "vest": "Yelek",
+      "zone": "Bölge",
+      "leak": "Sızıntı"
+    },
+    "days": ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"]
+  },
+  "ecosystem": {
+    "flowLabel": "Veri akışı",
+    "nodes": {
+      "environment": {
+        "title": "Endüstriyel Ortam",
+        "text": "Üretim holleri, tank sahaları, depolar ve kapalı alanlar — denetlenecek fiziksel alanlar."
+      },
+      "capture": {
+        "title": "Drone ve Kameralar",
+        "text": "Denetim drone'ları ve sabit IP/CCTV kameralar tesis genelinde görüntü ve sensör verisi toplar."
+      },
+      "edge": {
+        "title": "Edge AI",
+        "text": "Bilgisayarlı görü modelleri, gecikmeyi ve bant genişliğini azaltmak için kaynağa yakın çalışacak şekilde tasarlanır."
+      },
+      "platform": {
+        "title": "WIDDEI Platformu",
+        "text": "ISG360 tespitleri, olayları ve denetim kayıtlarını tek bir merkezi veri katmanında toplar."
+      },
+      "alerts": {
+        "title": "Uyarılar ve Analitik",
+        "text": "Bildirimler, raporlar ve eğilimler ekiplerin önceliklendirme yapmasına ve güvenlik performansını izlemesine yardımcı olur."
+      },
+      "operators": {
+        "title": "Endüstriyel Operatörler",
+        "text": "İş güvenliği uzmanları ve tesis yöneticileri içgörülere göre aksiyon alır ve sonraki denetim görevlerini planlar."
+      }
+    },
+    "feedback": "Görev planlama ve yapılandırma"
+  },
+  "industries": {
+    "useCasesLabel": "Olası uygulamalar",
+    "items": {
+      "manufacturing": {
+        "name": "İmalat",
+        "text": "Hareketli makineler, forkliftler ve vardiya bazlı KKD uyumu bulunan üretim holleri.",
+        "uses": ["KKD uyumu", "Makine bölgesi güvenliği", "Yüksek alan denetimi"]
+      },
+      "chemical": {
+        "name": "Kimya Tesisleri",
+        "text": "Sızıntıların ve yasaklı alan girişlerinin ciddi sonuçlar doğurduğu proses alanları.",
+        "uses": ["Görünür sızıntı tespiti", "Yasaklı alanlar", "Tank ve boru denetimi"]
+      },
+      "energy": {
+        "name": "Enerji",
+        "text": "Yüksekte ve yüksek riskli bölgelerde varlıkları bulunan santraller ve trafo merkezleri.",
+        "uses": ["Varlık denetimi", "Tehlikeli bölge takibi", "Uzaktan görsel kontrol"]
+      },
+      "textile": {
+        "name": "Tekstil",
+        "text": "Yoğun makine parkı ve kesintisiz çalışan geniş üretim alanları.",
+        "uses": ["KKD uyumu", "Koridor ve bölge güvenliği", "Proses takibi"]
+      },
+      "warehousing": {
+        "name": "Depolama",
+        "text": "Yüksek raf sistemleri, araç trafiği ve manuel denetimi yavaş olan geniş alanlar.",
+        "uses": ["Raf denetimi", "Yaya-araç bölgeleri", "Kapalı alan drone taramaları"]
+      },
+      "metal": {
+        "name": "Metal ve Çelik",
+        "text": "Isı, ağır yükler ve tavan vinçleri insanların uzak durması gereken bölgeler oluşturur.",
+        "uses": ["Vinç bölgesi güvenliği", "KKD uyumu", "Yapı denetimi"]
+      },
+      "water": {
+        "name": "Su Arıtma",
+        "text": "Erişimi zor havuzlar, pompa istasyonları ve kapalı alanlar.",
+        "uses": ["Kapalı alan denetimi", "Sızıntı takibi", "Çevre bölgeleri"]
+      }
+    }
+  },
+  "parts": {
+    "frame": {
+      "name": "Gövde",
+      "text": "Kapalı alanlarda yakın mesafe uçuş için kanallı pervane korumalı rijit gövde."
+    },
+    "camera": {
+      "name": "Kamera",
+      "text": "Denetim kalitesinde görüntü için stabilize gimbal faydalı yükü."
+    },
+    "sensors": {
+      "name": "Sensörler",
+      "text": "GPS'in olmadığı alanlarda konumlama ve engel farkındalığı için uzamsal algılama."
+    },
+    "processing": {
+      "name": "İşlem birimi",
+      "text": "Uçuş kontrolü ve uçta görüntü işleme için yerleşik hesaplama birimi."
+    },
+    "propulsion": {
+      "name": "İtki sistemi",
+      "text": "Kararlı ve kontrollü kapalı alan uçuşu için boyutlandırılmış fırçasız motorlar ve pervaneler."
+    },
+    "communication": {
+      "name": "Haberleşme sistemi",
+      "text": "Yer istasyonu ve merkezi platformla veri ve kontrol bağlantıları."
+    }
+  },
+  "pages": {
+    "drone": {
+      "eyebrow": "Ürün · Geliştiriliyor",
+      "title": "WIDDEI Drone Systems",
+      "subtitle": "Kapalı fabrikalar, erişimi zor yapılar ve insan erişiminin tehlikeli ya da maliyetli olduğu alanlar için tasarlanan endüstriyel denetim drone'ları.",
+      "capabilitiesTitle": "Tasarlanan yetenekler",
+      "capabilities": [
+        {
+          "title": "Kapalı fabrika denetimi",
+          "text": "Uydu konumlamanın kullanılamadığı kapalı ortamlarda uçuş.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Erişimi zor alanlar",
+          "text": "Yükseklikler, tavanlar, tanklar, kanallar ve kapalı alanlara görsel erişim.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Otonom denetim görevleri",
+          "text": "Merkezi platformdan planlanan tekrarlanabilir rotalar ve bölgeler.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Sensör ve kamera entegrasyonu",
+          "text": "Görsel ve ek algılama ihtiyaçları için modüler faydalı yükler.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Görüntü tabanlı risk tespiti",
+          "text": "Toplanan görüntülerin bilgisayarlı görü ile risk ve anomali açısından analizi.",
+          "status": "inDevelopment"
+        },
+        {
+          "title": "Platform entegrasyonu",
+          "text": "Görev verileri, sabit kamera tespitleriyle birlikte ISG360'a aktarılır.",
+          "status": "inDevelopment"
+        }
+      ],
+      "roadmapTitle": "Geliştirme yolu",
+      "roadmap": [
+        {
+          "phase": "Aşama 1",
+          "title": "Denetim iş akışları",
+          "text": "Mevcut drone platformlarıyla denetim görevlerinin, veri toplamanın ve platform entegrasyonunun tanımlanması.",
+          "status": "inDevelopment"
+        },
+        {
+          "phase": "Aşama 2",
+          "title": "Otonomi ve algılama",
+          "text": "Kapalı alan konumlama, engel farkındalığı ve otonom rota yürütme.",
+          "status": "research"
+        },
+        {
+          "phase": "Aşama 3",
+          "title": "WIDDEI donanımı",
+          "text": "Uzun vadeli hedef: kendi denetim drone donanımımızı tasarlamak ve üretmek.",
+          "status": "planned"
+        }
+      ],
+      "engineeringTitle": "Konsept mimari",
+      "engineeringText": "Konsept gövdenin ana alt sistemlerini incelemek için kaydırın."
+    },
+    "isg360": {
+      "eyebrow": "Ürün · Geliştiriliyor",
+      "title": "ISG360",
+      "subtitle": "Mevcut kameraları sürekli iş güvenliği takibine dönüştüren, yapay zekâ ve bilgisayarlı görü tabanlı endüstriyel iş güvenliği denetim platformu.",
+      "featuresTitle": "Geliştirilmekte olan platform yetenekleri",
+      "features": [
+        { "title": "KKD tespiti", "text": "Baret, yelek ve diğer kişisel koruyucu donanımlar." },
+        {
+          "title": "Yasaklı alanlar",
+          "text": "Poligonla tanımlanan bölgeler ve giriş ihlali tespiti."
+        },
+        {
+          "title": "Görünür sızıntı tespiti",
+          "text": "İzlenen yüzeylerdeki görünür sıvı dökülmeleri ve sızıntılar."
+        },
+        {
+          "title": "IP kamera ve CCTV",
+          "text": "Mevcut kamera altyapısıyla entegre olacak şekilde tasarlanır."
+        },
+        {
+          "title": "Gerçek zamanlı analiz",
+          "text": "Video akışlarının olaylar gerçekleşirken sürekli analizi."
+        },
+        {
+          "title": "Olay ve ihlal kayıtları",
+          "text": "Her tespit zaman, kamera ve kanıt kareyle birlikte kaydedilir."
+        },
+        {
+          "title": "Merkezi yönetim paneli",
+          "text": "Kameralar, kurallar, bölgeler ve kullanıcılar tek yerden yönetilir."
+        },
+        {
+          "title": "Bildirim ve raporlama",
+          "text": "Sorumlu ekiplere uyarılar ve dönemsel iş güvenliği raporları."
+        },
+        {
+          "title": "Drone görüntü analizi",
+          "text": "WIDDEI drone görevlerinden gelen görüntüler aynı platformda analiz edilir."
+        }
+      ],
+      "demoTitle": "Tespit modüllerini inceleyin",
+      "platformTitle": "Yönetim paneli önizlemesi"
+    },
+    "technology": {
+      "eyebrow": "Teknoloji",
+      "title": "Engineering the Future of Industrial Intelligence.",
+      "subtitle": "Bilgisayarlı görü, uç yapay zekâ, otonomi ve merkezi veri platformu — tek bir bütünleşik teknoloji altyapısı olarak geliştiriliyor.",
+      "pillarsTitle": "Teknoloji temelleri",
+      "pillars": [
+        {
+          "title": "Bilgisayarlı görü",
+          "text": "Endüstriyel sahnelerde insan, KKD, bölge ve görünür anomaliler için tespit ve segmentasyon modelleri."
+        },
+        {
+          "title": "Edge AI",
+          "text": "Kameraların yakınında ve araç üzerinde çalışacak şekilde tasarlanan çıkarım; gecikmeyi azaltır, ham videoyu yerelde tutar."
+        },
+        {
+          "title": "Otonom navigasyon",
+          "text": "Kapalı alan konumlama, engel farkındalığı ve tekrarlanabilir denetim rotaları üzerine araştırma."
+        },
+        {
+          "title": "Sensör entegrasyonu",
+          "text": "Daha zengin durum farkındalığı için kamera verisinin ek sensörlerle birleştirilmesi."
+        },
+        {
+          "title": "Merkezi platform",
+          "text": "Olaylar, görevler, kameralar, kullanıcılar ve raporlar için tek veri katmanı."
+        },
+        {
+          "title": "Entegrasyon öncelikli",
+          "text": "Mevcut CCTV altyapısı ve endüstriyel iş akışlarıyla bağlantı kuracak şekilde geliştirilir."
+        }
+      ],
+      "ecosystemTitle": "Sistem mimarisi",
+      "principlesTitle": "Mühendislik ilkeleri",
+      "principles": [
+        {
+          "title": "Dürüst yetenek beyanı",
+          "text": "Neyin geliştirildiğini, neyin planlandığını ve neyin araştırma olduğunu açıkça belirtiriz."
+        },
+        {
+          "title": "Tasarımdan gizlilik farkındalığı",
+          "text": "Kişileri tanımlamaya değil, kurallara ve olaylara odaklanan güvenlik analitiği."
+        },
+        {
+          "title": "Döngüde insan",
+          "text": "Yapay zekâ riskleri görünür kılar; kararları eğitimli insanlar verir."
+        },
+        {
+          "title": "Modüler donanım",
+          "text": "Kapalı sistemler yerine değiştirilebilir bileşenler ve faydalı yükler."
+        }
+      ]
+    },
+    "industries": {
+      "eyebrow": "Sektörler",
+      "title": "Denetimin en zor olduğu yerler için.",
+      "subtitle": "WIDDEI; tehlikeli alanları, geniş tesisleri ve sıkı iş güvenliği gereksinimleri olan sektörlere odaklanır.",
+      "note": "Aşağıdaki sektörler teknolojimizin hedef pazarlarıdır. Müşteri referansı değildir."
+    },
+    "rnd": {
+      "eyebrow": "Araştırma & Geliştirme",
+      "title": "See Beyond Human Limits.",
+      "subtitle": "Ar-Ge çalışmalarımız robotik, bilgisayarlı görü ve iş güvenliği mühendisliğini bir araya getirir — araştırma, geliştirme ve devreye alma arasında net bir ayrımla.",
+      "areasTitle": "Araştırma alanları",
+      "areas": [
+        {
+          "title": "Endüstriyel bilgisayarlı görü",
+          "text": "Tesislere özgü zor aydınlatma, örtüşme, toz ve kamera açılarında güvenilir tespit."
+        },
+        {
+          "title": "Kapalı alan drone otonomisi",
+          "text": "GPS'in olmadığı ve engellerin yoğun olduğu alanlarda navigasyon ve konumlama."
+        },
+        {
+          "title": "Uçta çalıştırma",
+          "text": "Sahadaki ve araç üzerindeki sınırlı donanımda çalışan verimli modeller."
+        },
+        {
+          "title": "Anomali tespiti",
+          "text": "Denetim görüntülerinden sızıntı veya engel gibi görünür sapmaların belirlenmesi."
+        },
+        {
+          "title": "Drone donanım tasarımı",
+          "text": "Kapalı alan endüstriyel denetimi için gövde, itki ve faydalı yük konseptleri."
+        },
+        {
+          "title": "İnsan odaklı güvenlik UX'i",
+          "text": "Güvenlik ekiplerinin uyarı yorgunluğu olmadan hızlı aksiyon almasını sağlayan arayüzler."
+        }
+      ],
+      "processTitle": "Nasıl geliştiriyoruz",
+      "process": [
+        {
+          "step": "01",
+          "title": "Sahayı anlamak",
+          "text": "Denetim ve iş güvenliği iş akışlarını doğrudan endüstriyel ortamlardan öğrenmek."
+        },
+        {
+          "step": "02",
+          "title": "Prototip",
+          "text": "Yazılım ve donanım prototiplerini kontrollü ortamlarda geliştirmek ve test etmek."
+        },
+        {
+          "step": "03",
+          "title": "Pilot",
+          "text": "Pilot iş ortaklarıyla gerçek operasyon koşullarında doğrulamak."
+        },
+        {
+          "step": "04",
+          "title": "Ölçeklendirme",
+          "text": "Sağlamlaştırma, sertifikasyon çalışmaları ve ürünleştirme."
+        }
+      ],
+      "pilotTitle": "Pilot iş ortaklığı programı",
+      "pilotText": "WIDDEI teknolojisini gerçek çalışma koşullarında birlikte geliştirmek ve doğrulamak isteyen endüstriyel tesisleri arıyoruz.",
+      "pilotCta": "Pilot İş Ortağı Olun"
+    },
+    "about": {
+      "eyebrow": "WIDDEI Hakkında",
+      "title": "Tehlikeli endüstriyel alanları görünür — ve daha güvenli — kılıyoruz.",
+      "subtitle": "WIDDEI; endüstriyel denetim ve iş güvenliği için yapay zekâ, robotik, otonom sistemler ve bilgisayarlı görü teknolojileri geliştiren bir teknoloji girişimidir.",
+      "missionTitle": "Misyon",
+      "mission": "Endüstriyel tesislerde insan erişiminin zor, tehlikeli veya maliyetli olduğu alanları robotik sistemler ve yapay zekâ kullanarak denetlemek, iş güvenliği risklerini tespit etmek ve işletmelere merkezi bir yönetim altyapısı sağlamak.",
+      "visionTitle": "Vizyon",
+      "vision": "Sahada neler olduğunu bilmek için kimsenin kendini riske atmak zorunda kalmadığı bir endüstri.",
+      "approachTitle": "Yaklaşımımız",
+      "approach": [
+        {
+          "title": "Tek ekosistem",
+          "text": "WIDDEI Drone Systems ve ISG360 ayrı girişimler değil, bütünleşik bir endüstriyel teknoloji ekosisteminin parçalarıdır."
+        },
+        {
+          "title": "Sivil ve endüstriyel",
+          "text": "Odağımız sivil endüstriyel denetim ve iş güvenliğidir."
+        },
+        {
+          "title": "Endüstriyle birlikte",
+          "text": "Endüstriyel tesisleri işleten ve koruyan insanların geri bildirimleriyle geliştiriyoruz."
+        },
+        {
+          "title": "Şeffaf ilerleme",
+          "text": "Geliştirme aşamamızı iş ortaklarımıza ve yatırımcılarımıza dürüstçe aktarıyoruz."
+        }
+      ],
+      "joinTitle": "Bizimle çalışın",
+      "joinText": "Tesisler, teknoloji ortakları, hızlandırma programları ve yatırımcılar — sizden haber almak isteriz."
+    },
+    "contact": {
+      "eyebrow": "İletişim",
+      "title": "Tesisiniz hakkında konuşalım.",
+      "subtitle": "Teknoloji gösterimi talep edin, pilot iş ortağı olarak başvurun ya da WIDDEI ekibiyle bir görüşme başlatın.",
+      "emailLabel": "E-posta",
+      "topicsTitle": "Yardımcı olabileceğimiz konular",
+      "topics": [
+        "Teknoloji gösterimleri",
+        "Pilot iş ortaklıkları",
+        "Yatırım ve hızlandırma programları",
+        "Teknik iş birliği"
+      ]
+    }
+  },
+  "form": {
+    "name": "Ad Soyad",
+    "company": "Şirket",
+    "email": "Kurumsal e-posta",
+    "industry": "Sektör",
+    "product": "İlgilenilen ürün",
+    "message": "Mesaj",
+    "select": "Seçiniz…",
+    "submit": "Mesajı gönder",
+    "submitting": "Gönderiliyor…",
+    "industries": {
+      "manufacturing": "İmalat",
+      "chemical": "Kimya tesisleri",
+      "energy": "Enerji",
+      "textile": "Tekstil",
+      "warehousing": "Depolama",
+      "metal": "Metal ve çelik",
+      "water": "Su arıtma",
+      "other": "Diğer"
+    },
+    "products": {
+      "drone": "WIDDEI Drone Systems",
+      "isg360": "ISG360",
+      "ecosystem": "Tüm ekosistem",
+      "pilot": "Pilot iş ortaklığı",
+      "other": "Diğer / genel talep"
+    },
+    "notConfiguredNotice": "Çevrim içi form iletimi henüz yapılandırılmadı. Girdiğiniz bilgiler doğrulanır, ancak mesajlar şu anda bu form üzerinden iletilemez.",
+    "errors": {
+      "nameRequired": "Lütfen adınızı girin.",
+      "companyRequired": "Lütfen şirketinizi girin.",
+      "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
+      "emailCorporate": "Lütfen kurumsal e-posta adresinizi kullanın.",
+      "industryRequired": "Lütfen bir sektör seçin.",
+      "productRequired": "Lütfen bir ürün seçin.",
+      "messageShort": "Lütfen en az 20 karakter yazın.",
+      "messageLong": "Lütfen mesajınızı 4000 karakterin altında tutun.",
+      "generic": "Lütfen işaretlenen alanları kontrol edin."
+    },
+    "result": {
+      "success": "Teşekkürler. Mesajınız WIDDEI ekibine iletildi.",
+      "notConfigured": "Mesajınız geçerli ancak GÖNDERİLMEDİ: çevrim içi iletim henüz yapılandırılmadı. Lütfen daha sonra tekrar deneyin.",
+      "failed": "Teknik bir sorun nedeniyle mesajınız iletilemedi. Lütfen daha sonra tekrar deneyin."
+    },
+    "privacy": "Gönderdiğiniz bilgileri yalnızca talebinize yanıt vermek için kullanırız."
+  },
+  "notFound": {
+    "title": "Sinyal kayboldu.",
+    "text": "Aradığınız sayfa mevcut değil veya taşınmış.",
+    "back": "Ana sayfaya dön"
+  }
+}
